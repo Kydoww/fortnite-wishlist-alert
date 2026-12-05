@@ -1,1 +1,99 @@
-{}
+{
+ "active": {},
+ "catalog": {
+  "167": [
+   1,
+   "Surf Witch"
+  ],
+  "17568": [
+   1,
+   "Tour-Ready Sabrina Carpenter"
+  ],
+  "20913": [
+   1,
+   "LISA"
+  ],
+  "210": [
+   1,
+   "Vix"
+  ],
+  "21399": [
+   1,
+   "Iconic Kim Kardashian"
+  ],
+  "23091": [
+   3,
+   "Stealth Breaker"
+  ],
+  "24423": [
+   1,
+   "Thana the Pale"
+  ],
+  "24540": [
+   1,
+   "Make You Mine Madison"
+  ],
+  "24541": [
+   1,
+   "Satin Angel Madison"
+  ],
+  "300": [
+   1,
+   "Holly Jammer"
+  ],
+  "5526": [
+   1,
+   "Unchained Ramirez"
+  ],
+  "5659": [
+   1,
+   "Chani"
+  ],
+  "6646": [
+   1,
+   "Lyric"
+  ],
+  "7852": [
+   3,
+   "The Axe of Champions 2.0"
+  ],
+  "866": [
+   1,
+   "Mogul Master"
+  ],
+  "9453": [
+   1,
+   "Serenade"
+  ],
+  "9497": [
+   1,
+   "Desert Dawn Lyric"
+  ],
+  "9528": [
+   1,
+   "Padmé Amidala"
+  ]
+ },
+ "fail_count": 0,
+ "keepalive": "2026-W49",
+ "wishlist_ids": [
+  167,
+  210,
+  300,
+  866,
+  5526,
+  5659,
+  6646,
+  7852,
+  9453,
+  9497,
+  9528,
+  17568,
+  20913,
+  21399,
+  23091,
+  24423,
+  24540,
+  24541
+ ]
+}
