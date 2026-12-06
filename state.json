@@ -1,6 +1,20 @@
 {
- "active": {},
+ "active": {
+  "20913": {
+   "first_seen": 1796565527,
+   "last_seen": 1796565527,
+   "name": "LISA"
+  }
+ },
  "catalog": {
+  "10490": [
+   1,
+   "Pincera"
+  ],
+  "126": [
+   1,
+   "Silver Surfer"
+  ],
   "167": [
    1,
    "Surf Witch"
@@ -21,6 +35,10 @@
    1,
    "Iconic Kim Kardashian"
   ],
+  "21428": [
+   1,
+   "Santa 'Brina"
+  ],
   "23091": [
    3,
    "Stealth Breaker"
@@ -37,9 +55,25 @@
    1,
    "Satin Angel Madison"
   ],
+  "24916": [
+   1,
+   "Nikki"
+  ],
   "300": [
    1,
    "Holly Jammer"
+  ],
+  "350": [
+   1,
+   "Chaos Agent"
+  ],
+  "362": [
+   1,
+   "Haze"
+  ],
+  "4322": [
+   1,
+   "Sarah Connor"
   ],
   "5526": [
    1,
@@ -53,6 +87,10 @@
    1,
    "Lyric"
   ],
+  "7783": [
+   1,
+   "Taskforce Rio"
+  ],
   "7852": [
    3,
    "The Axe of Champions 2.0"
@@ -65,6 +103,22 @@
    1,
    "Mogul Master"
   ],
+  "879": [
+   1,
+   "Ginger Gunner"
+  ],
+  "880": [
+   1,
+   "Red-Nosed Raider"
+  ],
+  "893": [
+   1,
+   "Red Knight"
+  ],
+  "898": [
+   1,
+   "Ghoul Trooper"
+  ],
   "9453": [
    1,
    "Serenade"
@@ -76,29 +130,47 @@
   "9528": [
    1,
    "Padmé Amidala"
+  ],
+  "9854": [
+   1,
+   "Ciri"
   ]
  },
+ "daily_done": "2026-12-06",
  "fail_count": 0,
  "keepalive": "2026-W49",
  "wishlist_ids": [
+  126,
   167,
   210,
   300,
+  350,
+  362,
   866,
+  879,
+  880,
+  893,
+  898,
+  4322,
   5526,
   5659,
   6646,
+  7783,
   7852,
   8125,
   9453,
   9497,
   9528,
+  9854,
+  10490,
   17568,
   20913,
   21399,
+  21428,
   23091,
   24423,
   24540,
-  24541
+  24541,
+  24916
  ]
 }
