@@ -2,8 +2,13 @@
  "active": {
   "20913": {
    "first_seen": 1796565527,
-   "last_seen": 1796565527,
+   "last_seen": 1796660562,
    "name": "LISA"
+  },
+  "9453": {
+   "first_seen": 1796660562,
+   "last_seen": 1796660562,
+   "name": "Serenade"
   }
  },
  "catalog": {
@@ -136,9 +141,9 @@
    "Ciri"
   ]
  },
- "daily_done": "2026-12-06",
+ "daily_done": "2026-12-07",
  "fail_count": 0,
- "keepalive": "2026-W49",
+ "keepalive": "2026-W50",
  "wishlist_ids": [
   126,
   167,
