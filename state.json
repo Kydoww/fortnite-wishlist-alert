@@ -1,13 +1,23 @@
 {
  "active": {
+  "167": {
+   "first_seen": 1796745527,
+   "last_seen": 1796745527,
+   "name": "Surf Witch"
+  },
   "20913": {
    "first_seen": 1796565527,
-   "last_seen": 1796660562,
+   "last_seen": 1796745527,
    "name": "LISA"
+  },
+  "893": {
+   "first_seen": 1796745527,
+   "last_seen": 1796745527,
+   "name": "Red Knight"
   },
   "9453": {
    "first_seen": 1796660562,
-   "last_seen": 1796660562,
+   "last_seen": 1796745527,
    "name": "Serenade"
   }
  },
@@ -43,6 +53,10 @@
   "21428": [
    1,
    "Santa 'Brina"
+  ],
+  "22633": [
+   1,
+   "Brunhild"
   ],
   "23091": [
    3,
@@ -139,9 +153,13 @@
   "9854": [
    1,
    "Ciri"
+  ],
+  "9957": [
+   1,
+   "Galaxy Crossfade"
   ]
  },
- "daily_done": "2026-12-07",
+ "daily_done": "2026-12-08",
  "fail_count": 0,
  "keepalive": "2026-W50",
  "wishlist_ids": [
@@ -167,11 +185,13 @@
   9497,
   9528,
   9854,
+  9957,
   10490,
   17568,
   20913,
   21399,
   21428,
+  22633,
   23091,
   24423,
   24540,
