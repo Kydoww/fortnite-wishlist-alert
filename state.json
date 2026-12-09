@@ -2,23 +2,18 @@
  "active": {
   "167": {
    "first_seen": 1796745527,
-   "last_seen": 1796745527,
+   "last_seen": 1796840993,
    "name": "Surf Witch"
   },
   "20913": {
    "first_seen": 1796565527,
-   "last_seen": 1796745527,
+   "last_seen": 1796840993,
    "name": "LISA"
   },
   "893": {
    "first_seen": 1796745527,
-   "last_seen": 1796745527,
+   "last_seen": 1796840993,
    "name": "Red Knight"
-  },
-  "9453": {
-   "first_seen": 1796660562,
-   "last_seen": 1796745527,
-   "name": "Serenade"
   }
  },
  "catalog": {
@@ -138,10 +133,6 @@
    1,
    "Ghoul Trooper"
   ],
-  "9453": [
-   1,
-   "Serenade"
-  ],
   "9497": [
    1,
    "Desert Dawn Lyric"
@@ -159,7 +150,7 @@
    "Galaxy Crossfade"
   ]
  },
- "daily_done": "2026-12-08",
+ "daily_done": "2026-12-09",
  "fail_count": 0,
  "keepalive": "2026-W50",
  "wishlist_ids": [
@@ -181,7 +172,6 @@
   7783,
   7852,
   8125,
-  9453,
   9497,
   9528,
   9854,
