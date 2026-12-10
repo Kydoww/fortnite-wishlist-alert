@@ -2,17 +2,12 @@
  "active": {
   "167": {
    "first_seen": 1796745527,
-   "last_seen": 1796840993,
+   "last_seen": 1796933877,
    "name": "Surf Witch"
-  },
-  "20913": {
-   "first_seen": 1796565527,
-   "last_seen": 1796840993,
-   "name": "LISA"
   },
   "893": {
    "first_seen": 1796745527,
-   "last_seen": 1796840993,
+   "last_seen": 1796933877,
    "name": "Red Knight"
   }
  },
@@ -68,6 +63,10 @@
   "24541": [
    1,
    "Satin Angel Madison"
+  ],
+  "2457": [
+   3,
+   "Leviathan Axe"
   ],
   "24916": [
    1,
@@ -150,7 +149,7 @@
    "Galaxy Crossfade"
   ]
  },
- "daily_done": "2026-12-09",
+ "daily_done": "2026-12-10",
  "fail_count": 0,
  "keepalive": "2026-W50",
  "wishlist_ids": [
@@ -165,6 +164,7 @@
   880,
   893,
   898,
+  2457,
   4322,
   5526,
   5659,
