@@ -1,8 +1,18 @@
 {
  "active": {
+  "21428": {
+   "first_seen": 1797941340,
+   "last_seen": 1797941340,
+   "name": "Santa 'Brina"
+  },
+  "880": {
+   "first_seen": 1797941340,
+   "last_seen": 1797941340,
+   "name": "Red-Nosed Raider"
+  },
   "881": {
    "first_seen": 1797855784,
-   "last_seen": 1797855784,
+   "last_seen": 1797941340,
    "name": "Nog Ops"
   }
  },
@@ -196,7 +206,7 @@
    "Galaxy Crossfade"
   ]
  },
- "daily_done": "2026-12-21",
+ "daily_done": "2026-12-22",
  "fail_count": 0,
  "keepalive": "2026-W52",
  "wishlist_ids": [
