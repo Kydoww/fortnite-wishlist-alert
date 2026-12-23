@@ -1,21 +1,5 @@
 {
- "active": {
-  "21428": {
-   "first_seen": 1797941340,
-   "last_seen": 1797941340,
-   "name": "Santa 'Brina"
-  },
-  "880": {
-   "first_seen": 1797941340,
-   "last_seen": 1797941340,
-   "name": "Red-Nosed Raider"
-  },
-  "881": {
-   "first_seen": 1797855784,
-   "last_seen": 1797941340,
-   "name": "Nog Ops"
-  }
- },
+ "active": {},
  "catalog": {
   "10490": [
    1,
@@ -29,10 +13,6 @@
    1,
    "Emma Frost"
   ],
-  "148": [
-   1,
-   "Adeline"
-  ],
   "17568": [
    1,
    "Tour-Ready Sabrina Carpenter"
@@ -44,14 +24,6 @@
   "210": [
    1,
    "Vix"
-  ],
-  "21399": [
-   1,
-   "Iconic Kim Kardashian"
-  ],
-  "21428": [
-   1,
-   "Santa 'Brina"
   ],
   "22633": [
    1,
@@ -165,18 +137,6 @@
    1,
    "Shady Zadie"
   ],
-  "879": [
-   1,
-   "Ginger Gunner"
-  ],
-  "880": [
-   1,
-   "Red-Nosed Raider"
-  ],
-  "881": [
-   1,
-   "Nog Ops"
-  ],
   "886": [
    1,
    "Dominator"
@@ -206,12 +166,11 @@
    "Galaxy Crossfade"
   ]
  },
- "daily_done": "2026-12-22",
+ "daily_done": "2026-12-23",
  "fail_count": 0,
  "keepalive": "2026-W52",
  "wishlist_ids": [
   126,
-  148,
   210,
   251,
   297,
@@ -221,9 +180,6 @@
   350,
   362,
   476,
-  879,
-  880,
-  881,
   886,
   898,
   2457,
@@ -250,12 +206,12 @@
   14512,
   17568,
   20913,
-  21399,
-  21428,
   22633,
   24423,
   24540,
+  24541,
   24705,
+  24816,
   24916
  ]
 }
