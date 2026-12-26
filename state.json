@@ -1,21 +1,5 @@
 {
- "active": {
-  "24916": {
-   "first_seen": 1798199388,
-   "last_seen": 1798199388,
-   "name": "Nikki"
-  },
-  "298": {
-   "first_seen": 1798199388,
-   "last_seen": 1798199388,
-   "name": "Cozy Commander"
-  },
-  "300": {
-   "first_seen": 1798199388,
-   "last_seen": 1798199388,
-   "name": "Holly Jammer"
-  }
- },
+ "active": {},
  "catalog": {
   "10490": [
    1,
@@ -65,10 +49,6 @@
    3,
    "Merry Mint Axe"
   ],
-  "24916": [
-   1,
-   "Nikki"
-  ],
   "251": [
    1,
    "Travis Scott"
@@ -76,14 +56,6 @@
   "297": [
    1,
    "Frozen Nog Ops"
-  ],
-  "298": [
-   1,
-   "Cozy Commander"
-  ],
-  "300": [
-   1,
-   "Holly Jammer"
   ],
   "324": [
    1,
@@ -182,7 +154,7 @@
    "Galaxy Crossfade"
   ]
  },
- "daily_done": "2026-12-25",
+ "daily_done": "2026-12-26",
  "fail_count": 0,
  "keepalive": "2026-W52",
  "wishlist_ids": [
@@ -190,8 +162,6 @@
   210,
   251,
   297,
-  298,
-  300,
   324,
   350,
   362,
@@ -227,7 +197,6 @@
   24540,
   24541,
   24705,
-  24816,
-  24916
+  24816
  ]
 }
