@@ -33,10 +33,6 @@
    1,
    "Thana the Pale"
   ],
-  "24540": [
-   1,
-   "Make You Mine Madison"
-  ],
   "2457": [
    3,
    "Leviathan Axe"
@@ -154,11 +150,12 @@
    "Galaxy Crossfade"
   ]
  },
- "daily_done": "2026-12-26",
+ "daily_done": "2026-12-27",
  "fail_count": 0,
  "keepalive": "2026-W52",
  "wishlist_ids": [
   126,
+  151,
   210,
   251,
   297,
@@ -194,8 +191,6 @@
   20913,
   22633,
   24423,
-  24540,
-  24541,
   24705,
   24816
  ]
